@@ -37,6 +37,11 @@ The pipeline ingests over **100 Million records** (approx. 20GB of raw CSV data)
 3.  **Load:** Bulk insert into SQL Server using `fast_executemany` for performance.
 4.  **Optimize:** Data stored in a Columnstore-indexed Fact Table for rapid OLAP operations.
 
+## 📸 Results Preview
+![capture 1](img/cap1.jpg)
+
+![capture 2](img/cap2.jpg)
+
 ## 💻 How to Run
 
 ### Prerequisites
